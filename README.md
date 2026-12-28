@@ -1,0 +1,1 @@
+Validates systemd port-forwarding timer specs from json lines, reporting drift on stderr with nonzero exit codes and clean sigpipe handling.
